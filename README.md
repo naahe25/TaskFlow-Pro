@@ -1,6 +1,6 @@
 # TaskFlow Pro
 
-A comprehensive full-stack project and task management application built with modern web technologies. TaskFlow Pro enables teams to collaborate seamlessly, manage projects efficiently, track tasks, and maintain team accountability.
+A comprehensive full-stack project and task management application built with modern web technologies. TaskFlow Pro enables teams to collaborate seamlessly, manage projects efficiently, track tasks[...]
 
 **🌐 Live-Deployed-link :** [https://taskflow-pro-yx5z.onrender.com](https://taskflow-pro-yx5z.onrender.com)
 
@@ -201,6 +201,19 @@ JWT_SECRET=your_jwt_secret_key
    ```bash
    npm run install-client
    ```
+
+## 🔓 Demo Login Credentials
+
+You can test the application with the following demo accounts:
+
+### Admin Login
+- **Email:** naahebd25@gmail.com
+- **Password:** 123456
+- **Secret Key:** iamadmin
+
+### Member Login
+- **Email:** naahebd@gmail.com
+- **Password:** 123456
 
 ## 🚀 Running the Application
 
